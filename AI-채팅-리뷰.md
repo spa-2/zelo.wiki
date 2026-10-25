@@ -38,7 +38,6 @@ AI·LLM 연동, 채팅 흐름, 리뷰 요약을 개발하며 학습한 개념과
 
 | 영역 | 글 | 주제 |
 |---|---|---|
-| 공통 · CI | [[Troubleshooting] SonarCloud 자동 분석과 GitHub Actions CI 분석 충돌 해결하기](https://grogrammer.tistory.com/199) | Automatic Analysis와 CI 분석 충돌 원인 및 분석 방식 통일 |
 | AI · CI | [[Troubleshooting] OpenAI를 부르는 클래스의 테스트 커버리지가 0%였던 이유](https://grogrammer.tistory.com/202) | CI에서 건너뛴 실제 호출 테스트의 한계와 ChatModel mock 단위 테스트 |
 | AI | [[Troubleshooting] Spring AI 2.0에서 OpenAI 타임아웃이 적용되지 않았던 이유](https://grogrammer.tistory.com/203) | 요청 옵션의 기본 타임아웃 덮어쓰기 재현과 defaultOptions 적용 |
 
@@ -58,7 +57,6 @@ AI·LLM 연동, 채팅 흐름, 리뷰 요약을 개발하며 학습한 개념과
 
 | 영역 | 글 | 주제 |
 |---|---|---|
-| AI · 협업 | [[TIL] 팀 프로젝트(Zelo) - 테스트 프로젝트 진행 및 초기세팅](https://grogrammer.tistory.com/200) | LLM 사전 테스트와 초기 환경 구성, 팀 의사결정과 협업에서 배운 점 |
 
 ## ✍️ 앞으로 작성할 주제
 
