@@ -22,17 +22,25 @@ AI·LLM 연동, 채팅 흐름, 리뷰 요약을 개발하며 학습한 개념과
 
 ### 📖 개념 정리
 
-아직 등록된 글이 없다. 개발 중 학습한 개념을 **정의 → 동작 원리 → 간단한 예제 → 프로젝트와의 연결** 순서로 정리한 뒤 추가한다.
+| 영역 | 글 | 주제 |
+|---|---|---|
+| AI | [서킷 브레이커 이해하기: 외부 LLM API의 장애가 우리 서비스로 번지지 않도록](https://grogrammer.tistory.com/204) | 서킷 상태 전이와 재시도·시간 제한의 역할, 장애 전파 방지 |
 
 ### 🏗️ 설계와 구현
 
 | 영역 | 글 | 주제 |
 |---|---|---|
 | AI | [LLM 장애 대응](LLM-장애-대응) | LLM 호출 실패에 대비한 장애 대응 |
+| 채팅 | [[기술선택근거] AI 채팅에 REST와 SSE를 선택한 이유](https://grogrammer.tistory.com/201) | 사용자 요청·조회와 실시간 알림의 역할 분리, 단계별 채팅 구현 계획 |
+| AI | [팀 프로젝트(Zelo) - LLM 구조화 출력: 엄격 모드 도입 배경](https://grogrammer.tistory.com/206) | MenuPlan 구조화 출력과 서버 검증의 이중 방어, 회귀 테스트 |
 
 ### 🐞 트러블슈팅
 
-아직 등록된 글이 없다. 실제 발생한 오류를 분석한 글을 이곳에 추가한다.
+| 영역 | 글 | 주제 |
+|---|---|---|
+| 공통 · CI | [[Troubleshooting] SonarCloud 자동 분석과 GitHub Actions CI 분석 충돌 해결하기](https://grogrammer.tistory.com/199) | Automatic Analysis와 CI 분석 충돌 원인 및 분석 방식 통일 |
+| AI · CI | [[Troubleshooting] OpenAI를 부르는 클래스의 테스트 커버리지가 0%였던 이유](https://grogrammer.tistory.com/202) | CI에서 건너뛴 실제 호출 테스트의 한계와 ChatModel mock 단위 테스트 |
+| AI | [[Troubleshooting] Spring AI 2.0에서 OpenAI 타임아웃이 적용되지 않았던 이유](https://grogrammer.tistory.com/203) | 요청 옵션의 기본 타임아웃 덮어쓰기 재현과 defaultOptions 적용 |
 
 ### 🚀 성능 개선
 
@@ -44,10 +52,13 @@ AI·LLM 연동, 채팅 흐름, 리뷰 요약을 개발하며 학습한 개념과
 |---|---|---|
 | AI · 리뷰 | [리뷰 요약 식품 안전 규칙 실험](리뷰-요약-식품-안전-규칙-실험(gpt‐6‐luna-low---gpt‐5‐mini-medium)) | 리뷰 요약의 식품 안전 규칙 실험 |
 | AI | [MenuPlan 모델 실측 보고서](MenuPlan-모델-실측-보고서) | MenuPlan 모델의 실측 기록 |
+| AI | [[기술선택근거] LLM 모델 및 추론 강도 선정을 위한 성능 평가](https://grogrammer.tistory.com/205) | 20개 문장·6개 조합·3회 반복 측정으로 정확도·응답 시간·비용 비교 |
 
 ### 📝 회고
 
-아직 등록된 글이 없다. 개발 과정의 배움과 한계를 정리한 글을 이곳에 추가한다.
+| 영역 | 글 | 주제 |
+|---|---|---|
+| AI · 협업 | [[TIL] 팀 프로젝트(Zelo) - 테스트 프로젝트 진행 및 초기세팅](https://grogrammer.tistory.com/200) | LLM 사전 테스트와 초기 환경 구성, 팀 의사결정과 협업에서 배운 점 |
 
 ## ✍️ 앞으로 작성할 주제
 
