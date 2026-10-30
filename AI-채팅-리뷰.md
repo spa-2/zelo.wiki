@@ -40,7 +40,7 @@
 
 | 영역 | 질문 | 글 |
 |---|---|---|
-| AI · 채팅 | 견적 생성·수정에 Tool Calling 대신 구조화된 계획을 받아 서버가 검증·적용하는 방식을 선택한 이유는 무엇인가? | [견적 생성·수정에 Tool Calling을 쓰지 않은 이유](https://grogrammer.tistory.com/216) |
+| AI · 채팅 | 견적 생성·수정에 Tool Calling 대신 구조화 방식을 쓴 이유는 무엇인가? | [견적 생성·수정에 Tool Calling을 쓰지 않은 이유](https://grogrammer.tistory.com/216) |
 
 ### 🐞 트러블슈팅
 
