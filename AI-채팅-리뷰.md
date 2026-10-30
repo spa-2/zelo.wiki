@@ -34,13 +34,11 @@
 | AI | LLM 응답을 MenuPlan으로 사용하려면, 왜 엄격 모드와 서버 검증이 모두 필요한가? | [팀 프로젝트(Zelo) - LLM 구조화 출력: 엄격 모드 도입 배경](https://grogrammer.tistory.com/206) |
 
 ### 🐞 트러블슈팅
-
 | 영역 | 질문 | 글 |
 |---|---|---|
 | AI · CI | OpenAI 호출 테스트가 있는데도 왜 CI 커버리지는 0%였고, 실제 API 호출 없이 어떻게 검증했는가? | [[Troubleshooting] OpenAI를 부르는 클래스의 테스트 커버리지가 0%였던 이유](https://grogrammer.tistory.com/202) |
 | AI | Spring AI 2.0에서 설정한 타임아웃이 왜 적용되지 않았고, 어떻게 바로잡았는가? | [[Troubleshooting] Spring AI 2.0에서 OpenAI 타임아웃이 적용되지 않았던 이유](https://grogrammer.tistory.com/203) |
-| AI | 왜 채팅 답변에 `**`이 보이고, 리뷰 요약에 소수의 의견이 들어갔는가? | [채팅 답변에 찍힌 `**`와 리뷰 요약의 "의견이 갈려요" 고치기]
-(https://github.com/spa-2/zelo/wiki/%EC%B1%84%ED%8C%85-%EB%8B%B5%EB%B3%80%EC%97%90-%EC%B0%8D%ED%9E%8C-%60**%60%EC%99%80-%EB%A6%AC%EB%B7%B0-%EC%9A%94%EC%95%BD%EC%9D%98-%22%EC%9D%98%EA%B2%AC%EC%9D%B4-%EA%B0%88%EB%A0%A4%EC%9A%94%22-%EA%B3%A0%EC%B9%98%EA%B8%B0) |
+| AI | 왜 채팅 답변에 `**`이 보이고, 리뷰 요약에 소수의 의견이 들어갔는가? | [채팅 답변에 찍힌 `**`와 리뷰 요약의 "의견이 갈려요" 고치기](https://github.com/spa-2/zelo/wiki/%EC%B1%84%ED%8C%85-%EB%8B%B5%EB%B3%80%EC%97%90-%EC%B0%8D%ED%9E%8C-%60**%60%EC%99%80-%EB%A6%AC%EB%B7%B0-%EC%9A%94%EC%95%BD%EC%9D%98-%22%EC%9D%98%EA%B2%AC%EC%9D%B4-%EA%B0%88%EB%A0%A4%EC%9A%94%22-%EA%B3%A0%EC%B9%98%EA%B8%B0) |
 
 
 ### 🚀 성능 개선
