@@ -40,6 +40,7 @@
 | AI | Spring AI 2.0에서 설정한 타임아웃이 왜 적용되지 않았고, 어떻게 바로잡았는가? | [Spring AI 2.0에서 OpenAI 타임아웃이 적용되지 않았던 이유](https://grogrammer.tistory.com/203) |
 | AI | 왜 채팅 답변에 `**`이 보이고, 리뷰 요약에 소수의 의견이 들어갔는가? | [채팅 답변에 찍힌 `**`와 리뷰 요약의 "의견이 갈려요" 고치기](https://github.com/spa-2/zelo/wiki/%EC%B1%84%ED%8C%85-%EB%8B%B5%EB%B3%80%EC%97%90-%EC%B0%8D%ED%9E%8C-%60**%60%EC%99%80-%EB%A6%AC%EB%B7%B0-%EC%9A%94%EC%95%BD%EC%9D%98-%22%EC%9D%98%EA%B2%AC%EC%9D%B4-%EA%B0%88%EB%A0%A4%EC%9A%94%22-%EA%B3%A0%EC%B9%98%EA%B8%B0) |
 | AI · 채팅 | 마요네즈를 추가했더니 왜 통햄이 사라졌는가? | [완료된 견적과 LLM 의도 분류가 엇갈린 문제](https://github.com/spa-2/zelo/wiki/%EB%A7%88%EC%9A%94%EB%84%A4%EC%A6%88%EB%A5%BC-%EC%B6%94%EA%B0%80%ED%96%88%EB%8D%94%EB%8B%88-%ED%86%B5%ED%96%84%EC%9D%B4-%EC%82%AC%EB%9D%BC%EC%A1%8C%EB%8B%A4-%E2%80%94-%EB%A7%8C%EB%A3%8C%EB%90%9C-%EA%B2%AC%EC%A0%81%EA%B3%BC-LLM-%EC%9D%98%EB%8F%84-%EB%B6%84%EB%A5%98%EA%B0%80-%EC%97%87%EA%B0%88%EB%A6%B0-%EB%AC%B8%EC%A0%9C) |
+| AI · 채팅 | 간헐적으로 AI_009이 발생하는 이유가 무엇인가? | [완료된 견적과 LLM 의도 분류가 엇갈린 문제](https://github.com/spa-2/zelo/wiki/HttpStatus.BAD_GATEWAY%EC%9D%98-%EC%9B%90%EC%9D%B8--%EB%B6%84%EC%84%9D-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95) |
 
 
 ### 🚀 성능 개선
