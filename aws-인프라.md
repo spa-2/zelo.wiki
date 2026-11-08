@@ -1,7 +1,7 @@
 # AWS 인프라 선택 근거
 
 > 이 문서는 **인프라 구성 요소를 왜 선택했는지**만 정리한다. (클라우드, 컴퓨팅, 메일, 프론트 호스팅, 배포 방식, IaC 도구)
-> Terraform 코드가 어떻게 구성되어 있는지는 위키 [테라폼 구성](https://github.com/spa-2/zelo/wiki/%ED%86%B5%ED%95%A9-%EC%9D%B8%ED%94%84%EB%9D%BC)에서 설명한다.
+> Terraform 코드가 어떻게 구성되어 있는지는 위키 [테라폼 구성](https://github.com/spa-2/zelo/wiki/%ED%85%8C%EB%9D%BC%ED%8F%BC-%EA%B5%AC%EC%84%B1)에서 설명한다.
 
 ---
 
@@ -168,4 +168,4 @@
 - 시장 점유율 1위 도구라 **AI 어시스턴트의 학습 데이터가 풍부**해서 코드 작성과 트러블슈팅 생산성이 높다. 제한된 일정 안에 안정적인 구조를 만들기에 유리하다고 판단했다.
 - 감수한 한계: 현재 **로컬 state**라서 여럿이 apply 하기 어렵고 시크릿이 state에 평문으로 남는다. 협업이 필요해지면 암호화된 원격 state(S3 + 잠금)로 옮긴다.
 
-> Terraform 코드가 어떻게 구성되어 있는지(파일 구조, 리소스 설계, 실행 순서)는 위키 [테라폼 구성](https://github.com/spa-2/zelo/wiki/%ED%86%B5%ED%95%A9-%EC%9D%B8%ED%94%84%EB%9D%BC)를 참고한다.
+> Terraform 코드가 어떻게 구성되어 있는지(파일 구조, 리소스 설계, 실행 순서)는 위키 [테라폼 구성](https://github.com/spa-2/zelo/wiki/%ED%85%8C%EB%9D%BC%ED%8F%BC-%EA%B5%AC%EC%84%B1)를 참고한다.
