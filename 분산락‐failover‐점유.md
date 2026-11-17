@@ -30,6 +30,8 @@
 - 그런데 **배송지 등록·삭제는 장애 직후부터 테스트가 끝날 때까지 계속 409**였다. 409는 락을 3초 기다리다 포기했다는 뜻이다.
 - DB는 이미 돌아왔는데도 풀리지 않았다.
 
+<img width="1248" height="539" alt="스크린샷 2026-11-17 오후 4 50 01" src="https://github.com/user-attachments/assets/1e74119a-34ab-44a9-8b7f-da8ee8442ebc" />
+
 <!-- TODO(선택): 수정 전 타임라인 이미지. 위키 저장소에 업로드하거나 raw URL 사용
 ![RDS 수정 전 타임라인](이미지 주소: results/20261112-141352-aws-rds/timeline.svg)
 -->
