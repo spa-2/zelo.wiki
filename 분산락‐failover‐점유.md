@@ -45,7 +45,17 @@
 - 남은 시간(TTL)이 **줄지 않고 계속 30초 근처로 갱신**됐다. (29756ms, 29811ms)
 - 약 26분 뒤 키를 수동으로 삭제해서 풀었다.
 
-증거: `docs/failover-test/results/20261112-141352-aws-rds/redis-lock-evidence.txt`
+```
+# RDS failover 테스트 후 Redis에 남은 분산락 (2026-11-12, bastion에서 primary 엔드포인트로 조회)
+
+ROLE master
+
+KEYS lock:*            -> lock:user:address:2
+PTTL  29756 / 29811 ms (4초 간격 두 번. 30초 락인데 줄지 않고 계속 연장됨 = watchdog이 붙잡고 있음)
+HGETALL                -> 6ed49e4a-9988-4c53-8e39-753cb6acce10:97 (소유자 앱UUID:스레드)
+DEL lock:user:address:2 -> 1, 이후 EXISTS 0
+```
+
 
 ### 3-2. 락 주인은 이미 일을 끝낸 상태였다
 스레드 덤프를 떴더니 락을 잡았던 요청의 스레드는 **이미 요청을 끝내고 쉬고 있었다.** 즉 "일하는 중이라서 락을 쥐고 있는" 상황이 아니었다.
